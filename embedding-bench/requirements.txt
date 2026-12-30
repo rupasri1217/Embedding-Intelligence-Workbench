@@ -1,0 +1,11 @@
+sentence-transformers>=2.2.0
+torch
+datasets
+psutil
+tabulate
+fastembed
+libembedding
+numpy
+scipy
+plotly
+streamlit
